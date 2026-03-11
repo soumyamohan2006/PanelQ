@@ -53,7 +53,7 @@ export default function Register() {
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        style={{ width: '100%', maxWidth: '400px' }}
+        style={{ width: '100%', maxWidth: '480px' }}
       >
         <div className="glass-card">
           <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
