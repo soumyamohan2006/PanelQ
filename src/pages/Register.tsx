@@ -53,7 +53,7 @@ export default function Register() {
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        style={{ width: '100%', maxWidth: '480px' }}
+        style={{ width: '100%', maxWidth: '560px' }}
       >
         <div className="glass-card">
           <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
@@ -83,14 +83,14 @@ export default function Register() {
             <div className="input-group">
               <label className="input-label">Full Name</label>
               <div style={{ position: 'relative' }}>
-                <User style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.25rem' }} />
+                <User style={{ position: 'absolute', left: '1.25rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.5rem' }} />
                 <input
                   type="text"
                   required
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   className="input-field"
-                  style={{ paddingLeft: '3rem' }}
+                  style={{ paddingLeft: '3.5rem', height: '3.5rem' }}
                   placeholder="John Doe"
                 />
               </div>
@@ -99,14 +99,14 @@ export default function Register() {
             <div className="input-group">
               <label className="input-label">Email Address</label>
               <div style={{ position: 'relative' }}>
-                <Mail style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.25rem' }} />
+                <Mail style={{ position: 'absolute', left: '1.25rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.5rem' }} />
                 <input
                   type="email"
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="input-field"
-                  style={{ paddingLeft: '3rem' }}
+                  style={{ paddingLeft: '3.5rem', height: '3.5rem' }}
                   placeholder="name@example.com"
                 />
               </div>
@@ -115,14 +115,14 @@ export default function Register() {
             <div className="input-group">
               <label className="input-label">Password</label>
               <div style={{ position: 'relative' }}>
-                <Lock style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.25rem' }} />
+                <Lock style={{ position: 'absolute', left: '1.25rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.5rem' }} />
                 <input
                   type="password"
                   required
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   className="input-field"
-                  style={{ paddingLeft: '3rem' }}
+                  style={{ paddingLeft: '3.5rem', height: '3.5rem' }}
                   placeholder="••••••••"
                 />
               </div>
@@ -131,14 +131,14 @@ export default function Register() {
             <div className="input-group">
               <label className="input-label">Confirm Password</label>
               <div style={{ position: 'relative' }}>
-                <Lock style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.25rem' }} />
+                <Lock style={{ position: 'absolute', left: '1.25rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.5rem' }} />
                 <input
                   type="password"
                   required
                   value={confirmPassword}
                   onChange={(e) => setConfirmPassword(e.target.value)}
                   className="input-field"
-                  style={{ paddingLeft: '3rem' }}
+                  style={{ paddingLeft: '3.5rem', height: '3.5rem' }}
                   placeholder="••••••••"
                 />
               </div>

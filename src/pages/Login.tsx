@@ -47,7 +47,7 @@ export default function Login() {
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        style={{ width: '100%', maxWidth: '480px' }}
+        style={{ width: '100%', maxWidth: '560px' }}
       >
         <div className="glass-card">
           <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
@@ -77,34 +77,34 @@ export default function Login() {
             <div className="input-group">
               <label className="input-label">Email Address</label>
               <div style={{ position: 'relative' }}>
-                <Mail style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.25rem' }} />
+                <Mail style={{ position: 'absolute', left: '1.25rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.5rem' }} />
                 <input
-                  type="email"
-                  required
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  className="input-field"
-                  style={{ paddingLeft: '3rem' }}
-                  placeholder="name@example.com"
-                />
-              </div>
-            </div>
+                   type="email"
+                   required
+                   value={email}
+                   onChange={(e) => setEmail(e.target.value)}
+                   className="input-field"
+                   style={{ paddingLeft: '3.5rem', height: '3.5rem' }}
+                   placeholder="name@example.com"
+                 />
+               </div>
+             </div>
 
-            <div className="input-group">
-              <label className="input-label">Password</label>
-              <div style={{ position: 'relative' }}>
-                <Lock style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.25rem' }} />
-                <input
-                  type="password"
-                  required
-                  value={password}
-                  onChange={(e) => setPassword(e.target.value)}
-                  className="input-field"
-                  style={{ paddingLeft: '3rem' }}
-                  placeholder="••••••••"
-                />
-              </div>
-            </div>
+             <div className="input-group">
+               <label className="input-label">Password</label>
+               <div style={{ position: 'relative' }}>
+                 <Lock style={{ position: 'absolute', left: '1.25rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)', width: '1.5rem' }} />
+                 <input
+                   type="password"
+                   required
+                   value={password}
+                   onChange={(e) => setPassword(e.target.value)}
+                   className="input-field"
+                   style={{ paddingLeft: '3.5rem', height: '3.5rem' }}
+                   placeholder="••••••••"
+                 />
+               </div>
+             </div>
 
             <button 
               type="submit"
